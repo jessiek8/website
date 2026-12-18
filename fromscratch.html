@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>The Dance Diary</title>
+    <link rel="stylesheet" href="css/fromscratch.css">
+</head>
+<body id="top">
+    <nav aria-label="Main">
+        <a href="index.html">Resume</a>
+        <a href="#practice">DANCE!</a>
+        <a href="webapp.html">Word game</a>
+    </nav>
+    <header>
+        <h1>Dance</h1>
+        <p>Little moments growing up</p>
+    </header>
+    <main>
+        <div role="region" id="gallery" aria-label="Dance gallery">
+            <figure>
+                <img src="assets/img/jessiedance.jpg" alt="Jessie dancing">
+                <figcaption>Dance Comps</figcaption>
+            </figure>
+            <figure>
+                <img src="assets/img/dance.jpg" alt="Cheer Dance">
+                <figcaption>Cheer Camps</figcaption>
+            </figure>
+            <figure>
+                <img src="assets/img/danceclass.jpg" alt="Dance Class">
+                <figcaption>Dance Class</figcaption>
+            </figure>
+        </div>
+        <div id="practice">
+            <h2>The Dance Experience</h2>
+            <ol>
+                <li>Dance Comps
+                    <ul>
+                        <li>Play bubble gum bubble gum, lemonade, and down by the banks while you wait to go on.</li>
+                        <li>Run and change between perfomances so you can make it to your next dance.</li>
+                    </ul>
+                </li>
+                <li>Cheer Camps
+                    <ul>
+                        <li>Hangout with friends and learn the routine.</li>
+                        <li>Perform during half time, nervous as can be.</li>
+                    </ul>
+                </li>
+                <li>Dance Class
+                    <ul>
+                        <li>Learn the technique and improve your skills.</li>
+                        <li>Learn new routines to prepare for the competiton and recital.</li>
+                    </ul>
+                </li>
+            </ol>
+        </div>
+        <section id="video">
+            <h2>In the spotlight</h2>
+            <div class="screen">
+                <iframe
+                    src="https://www.youtube.com/embed/zfz1JKDIJtk"
+                    title="Dance performance"
+                    loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <p><a href="https://www.youtube.com/shorts/zfz1JKDIJtk">Watch on YouTube ↗</a></p>
+            <script>
+                if (location.protocol === "file:") {
+                    const screenBox = document.querySelector("#video .screen");
+                    const preview = document.createElement("a");
+                    preview.href = "http://127.0.0.1:5500/fromscratch.html#video";
+                    preview.textContent = "Open the local preview to play the video";
+                    screenBox.replaceChildren(preview);
+                }
+            </script>
+        </section>
+        <section id="tableau">
+            <h2>Dance Styles by State</h2>
+            <iframe
+                src="https://public.tableau.com/views/DanceStyleByState/DominatingDancingStyle?:showVizHome=no&amp;:embed=yes&amp;:toolbar=yes"
+                title="Interactive Tableau visualization of dance styles by state by Miori Kennedy"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+            <p><a href="https://public.tableau.com/app/profile/miori.kennedy4763/viz/DanceStyleByState/DominatingDancingStyle">Explore Miori Kennedy’s visualization on Tableau Public ↗</a></p>
+        </section>
+    </main>
+    <footer><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
